@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://playgreedsupport-ux.github.io/sitemap.xml
